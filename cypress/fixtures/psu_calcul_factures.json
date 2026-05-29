@@ -1,0 +1,1050 @@
+
+{
+"_doc": {
+"description": "Fixture calcul factures PSU – Janvier - Février 2026",
+"periodes": ["SBE Février 2026"],
+"_note_ids": "IDs familles/enfants dans test_config.js",
+"_note_paramcreche": [
+"PARAMCRECHE est une constante de test_config.js à modifier manuellement avant chaque run.",
+"Elle représente le paramétrage physique de la crèche dans AXELnet (bouton radio + case à cocher).",
+"Le test lit scenario[periode].h_facturer[PARAMCRECHE] pour obtenir le nombre d'heures attendu.",
+"null = combinaison non applicable ou non discriminante pour ce profil/scénario (test ignoré)."
+],
+"_paramcreche_legend": {
+"prev-cocher":        "Radio=Prendre en compte le prévis + Hors-prévis coché",
+"pasforcer-cocher":   "Radio=Ne pas forcer le contrat    + Hors-prévis coché",
+"pasforcer-decocher": "Radio=Ne pas forcer le contrat    + Hors-prévis décoché",
+"forcer-decocher":    "Radio=Forcer le contrat           + Hors-prévis décoché"
+}
+},
+"profils": {
+"OCCA_HPA": {
+"_description": "Occasionnel / crèche continue 07h00-19h00",
+"type_contrat": "occasionnel",
+"cfg_familles_key": "F1",
+"cfg_ga_keys": ["occaPourcentHpa", "occaAgendaHpa"],
+"scenarios": [
+{
+"_label": "REELLES=Non / Pendulaire / ½h / Tol 5min",
+"params": {
+"psu_occasionnel_reelles": "Non",
+"type_arrondi":            "Pendulaire",
+"pas_arrondi":             "½h",
+"tolerance_min":           5
+},
+"janvier": {
+"periode_facturation": "SBE Janvier 2026",
+"h_facturer": {
+"prev-cocher":        95.0,
+"pasforcer-cocher":   83.0,
+"pasforcer-decocher": 83.0,
+"forcer-decocher":    83.0
+},
+"jours": [
+{ "date": "2026-01-05", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-06", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-07", "debut_prevu": "08:30", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-08", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "17:00", "h_retenues": 10.0 },
+{ "date": "2026-01-09", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-01-12", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:54", "fin_reelle": "18:05", "h_retenues": 10.5 },
+{ "date": "2026-01-13", "debut_prevu": "07:00", "fin_prevue": "19:00", "debut_reel": "10:00", "fin_reelle": "12:00", "h_retenues": 12.0 },
+{ "date": "2026-01-14", "debut_prevu": "10:00", "fin_prevue": "12:00", "debut_reel": "07:00", "fin_reelle": "19:00", "h_retenues": 12.0 },
+{ "date": "2026-01-15", "debut_prevu": "08:00", "fin_prevue": "17:00", "debut_reel": "09:00", "fin_reelle": "18:00", "h_retenues": 10.0 }
+]
+},
+"fevrier": {
+"periode_facturation": "SBE Février 2026",
+"h_facturer": {
+"prev-cocher":        193.5,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-03", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-02-05", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "19:00", "h_retenues": 10.0 },
+{ "date": "2026-02-07", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-09", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:55", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-02-10", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:00", "h_retenues": 9.5 },
+{ "date": "2026-02-12", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-13", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-02-14", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-16", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-17", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-18", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-19", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-20", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-23", "debut_reel": "07:55", "fin_reelle": "18:05", "h_retenues": 10.0 },
+{ "date": "2026-02-24", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-25", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-02-26", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-27", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 }
+]
+}
+},
+{
+"_label": "REELLES=Non / Amplitude / ½h / Tol 5min",
+"params": {
+"psu_occasionnel_reelles": "Non",
+"type_arrondi":            "Amplitude",
+"pas_arrondi":             "½h",
+"tolerance_min":           5
+},
+"janvier": {
+"periode_facturation": "SBE Janvier 2026",
+"h_facturer": {
+"prev-cocher":        95.0,
+"pasforcer-cocher":   83.0,
+"pasforcer-decocher": 83.0,
+"forcer-decocher":    83.0
+},
+"jours": [
+{ "date": "2026-01-05", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-06", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-07", "debut_prevu": "08:30", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-08", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "17:00", "h_retenues": 10.0 },
+{ "date": "2026-01-09", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-01-12", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:54", "fin_reelle": "18:05", "h_retenues": 10.5 },
+{ "date": "2026-01-13", "debut_prevu": "07:00", "fin_prevue": "19:00", "debut_reel": "10:00", "fin_reelle": "12:00", "h_retenues": 12.0 },
+{ "date": "2026-01-14", "debut_prevu": "10:00", "fin_prevue": "12:00", "debut_reel": "07:00", "fin_reelle": "19:00", "h_retenues": 12.0 },
+{ "date": "2026-01-15", "debut_prevu": "08:00", "fin_prevue": "17:00", "debut_reel": "09:00", "fin_reelle": "18:00", "h_retenues": 9.0 }
+]
+},
+"fevrier": {
+"periode_facturation": "SBE Février 2026",
+"h_facturer": {
+"prev-cocher":        193.5,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-03", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-02-05", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "19:00", "h_retenues": 10.0 },
+{ "date": "2026-02-07", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-09", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:55", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-02-10", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:00", "h_retenues": 9.5 },
+{ "date": "2026-02-12", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-13", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-02-14", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-16", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-17", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-18", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-19", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-20", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-23", "debut_reel": "07:55", "fin_reelle": "18:05", "h_retenues": 10.5 },
+{ "date": "2026-02-24", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-25", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-02-26", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-27", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 }
+]
+}
+},
+{
+"_label": "REELLES=Oui / Pendulaire / ½h / Tol 5min",
+"params": {
+"psu_occasionnel_reelles": "Oui",
+"type_arrondi":            "Pendulaire",
+"pas_arrondi":             "½h",
+"tolerance_min":           5
+},
+"janvier": {
+"periode_facturation": "SBE Janvier 2026",
+"h_facturer": {
+"prev-cocher":        83.0,
+"pasforcer-cocher":   83.0,
+"pasforcer-decocher": 83.0,
+"forcer-decocher":    83.0
+},
+"jours": [
+{ "date": "2026-01-05", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-06", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-07", "debut_prevu": "08:30", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-08", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "17:00", "h_retenues": 9.0 },
+{ "date": "2026-01-09", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-01-12", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:54", "fin_reelle": "18:05", "h_retenues": 10.5 },
+{ "date": "2026-01-13", "debut_prevu": "07:00", "fin_prevue": "19:00", "debut_reel": "10:00", "fin_reelle": "12:00", "h_retenues": 2.0 },
+{ "date": "2026-01-14", "debut_prevu": "10:00", "fin_prevue": "12:00", "debut_reel": "07:00", "fin_reelle": "19:00", "h_retenues": 12.0 },
+{ "date": "2026-01-15", "debut_prevu": "08:00", "fin_prevue": "17:00", "debut_reel": "09:00", "fin_reelle": "18:00", "h_retenues": 9.0 }
+]
+},
+"fevrier": {
+"periode_facturation": "SBE Février 2026",
+"h_facturer": {
+"prev-cocher":        193.0,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-03", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-02-05", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "19:00", "h_retenues": 10.0 },
+{ "date": "2026-02-07", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-09", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:55", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-02-10", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:00", "h_retenues": 9.0 },
+{ "date": "2026-02-12", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-13", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-02-14", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-16", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-17", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-18", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-19", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-20", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-23", "debut_reel": "07:55", "fin_reelle": "18:05", "h_retenues": 10.0 },
+{ "date": "2026-02-24", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-25", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-02-26", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-27", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 }
+]
+}
+},
+{
+"_label": "REELLES=Oui / Amplitude / ½h / Tol 5min",
+"params": {
+"psu_occasionnel_reelles": "Oui",
+"type_arrondi":            "Amplitude",
+"pas_arrondi":             "½h",
+"tolerance_min":           5
+},
+"janvier": {
+"periode_facturation": "SBE Janvier 2026",
+"h_facturer": {
+"prev-cocher":        83.0,
+"pasforcer-cocher":   83.0,
+"pasforcer-decocher": 83.0,
+"forcer-decocher":    83.0
+},
+"jours": [
+{ "date": "2026-01-05", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-06", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-07", "debut_prevu": "08:30", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-08", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "17:00", "h_retenues": 9.0 },
+{ "date": "2026-01-09", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-01-12", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:54", "fin_reelle": "18:05", "h_retenues": 10.5 },
+{ "date": "2026-01-13", "debut_prevu": "07:00", "fin_prevue": "19:00", "debut_reel": "10:00", "fin_reelle": "12:00", "h_retenues": 2.0 },
+{ "date": "2026-01-14", "debut_prevu": "10:00", "fin_prevue": "12:00", "debut_reel": "07:00", "fin_reelle": "19:00", "h_retenues": 12.0 },
+{ "date": "2026-01-15", "debut_prevu": "08:00", "fin_prevue": "17:00", "debut_reel": "09:00", "fin_reelle": "18:00", "h_retenues": 9.0 }
+]
+},
+"fevrier": {
+"periode_facturation": "SBE Février 2026",
+"h_facturer": {
+"prev-cocher":        193.0,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-03", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-02-05", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "19:00", "h_retenues": 10.0 },
+{ "date": "2026-02-07", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-09", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:55", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-02-10", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:00", "h_retenues": 9.0 },
+{ "date": "2026-02-12", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-13", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-02-14", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-16", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-17", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-18", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-19", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-20", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-23", "debut_reel": "07:55", "fin_reelle": "18:05", "h_retenues": 10.5 },
+{ "date": "2026-02-24", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-25", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-02-26", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-27", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 }
+]
+}
+}
+]
+},
+"OCCA_QUART": {
+"_description": "Occasionnel / crèche coupée 08h15-11h45 / 13h45-18h45",
+"type_contrat": "occasionnel",
+"cfg_familles_key": "F2",
+"cfg_ga_keys": ["occaPourcentQuarta", "occaAgendaQuarta"],
+"scenarios": [
+{
+"_label": "REELLES=Non / Pendulaire / ½h / Tol 5min",
+"params": {
+"psu_occasionnel_reelles": "Non",
+"type_arrondi":            "Pendulaire",
+"pas_arrondi":             "½h",
+"tolerance_min":           5
+},
+"janvier": {
+"periode_facturation": "SBE Janvier 2026",
+"h_facturer": {
+"prev-cocher":        55.0,
+"pasforcer-cocher":   47.75,
+"pasforcer-decocher": 47.75,
+"forcer-decocher":    47.75
+},
+"jours": [
+{ "date": "2026-01-01", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-01-02", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-01-03", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 2.25 },
+{ "date": "2026-01-04", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-01-05", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-01-06", "debut_prevu": "09:00", "fin_prevue": "10:00", "debut_reel": "09:00", "fin_reelle": "10:06", "h_retenues": 1.5 },
+{ "date": "2026-01-07", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-01-08", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-01-09", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "13:50", "fin_reelle": "16:00", "h_retenues": 2.25 },
+{ "date": "2026-01-10", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:00", "h_retenues": 5.0 },
+{ "date": "2026-01-11", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 },
+{ "date": "2026-01-12", "debut_prevu": "14:00", "fin_prevue": "15:00", "debut_reel": "14:00", "fin_reelle": "15:06", "h_retenues": 1.5 },
+{ "date": "2026-01-13", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 8.0 },
+{ "date": "2026-01-14", "debut_prevu": "08:45", "fin_prevue": "11:00", "debut_reel": "09:30", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-01-15", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:56", "fin_reelle": "10:50", "h_retenues": 2.25 },
+{ "date": "2026-01-16", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:05", "h_retenues": 2.0 }
+]
+},
+"fevrier": {
+"periode_facturation": "SBE Février 2026",
+"h_facturer": {
+"prev-cocher":        93.25,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "09:00", "fin_reelle": "11:00", "h_retenues": 2.0 },
+{ "date": "2026-02-02", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-03", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-05", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "10:06", "h_retenues": 1.5 },
+{ "date": "2026-02-09", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:06", "h_retenues": 2.5 },
+{ "date": "2026-02-09", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:05", "h_retenues": 2.0 },
+{ "date": "2026-02-10", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-12", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 8.0 },
+{ "date": "2026-02-13", "debut_reel": "14:00", "fin_reelle": "15:06", "h_retenues": 1.5 },
+{ "date": "2026-02-14", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-16", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-16", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-17", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-18", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 8.0 },
+{ "date": "2026-02-19", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-21", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-23", "debut_reel": "08:55", "fin_reelle": "11:05", "h_retenues": 2.0 },
+{ "date": "2026-02-23", "debut_reel": "14:00", "fin_reelle": "16:06", "h_retenues": 2.5 },
+{ "date": "2026-02-24", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 },
+{ "date": "2026-02-25", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-26", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 },
+{ "date": "2026-02-28", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 }
+]
+}
+},
+{
+"_label": "REELLES=Non / Amplitude / ½h / Tol 5min",
+"params": {
+"psu_occasionnel_reelles": "Non",
+"type_arrondi":            "Amplitude",
+"pas_arrondi":             "½h",
+"tolerance_min":           5
+},
+"janvier": {
+"periode_facturation": "SBE Janvier 2026",
+"h_facturer": {
+"prev-cocher":        55.5,
+"pasforcer-cocher":   49.0,
+"pasforcer-decocher": 49.0,
+"forcer-decocher":    49.0
+},
+"jours": [
+{ "date": "2026-01-01", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-01-02", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-01-03", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 2.5 },
+{ "date": "2026-01-04", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-01-05", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.0 },
+{ "date": "2026-01-06", "debut_prevu": "09:00", "fin_prevue": "10:00", "debut_reel": "09:00", "fin_reelle": "10:06", "h_retenues": 1.5 },
+{ "date": "2026-01-07", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-01-08", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-01-09", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "13:50", "fin_reelle": "16:00", "h_retenues": 2.5 },
+{ "date": "2026-01-10", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:00", "h_retenues": 5.0 },
+{ "date": "2026-01-11", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 },
+{ "date": "2026-01-12", "debut_prevu": "14:00", "fin_prevue": "15:00", "debut_reel": "14:00", "fin_reelle": "15:06", "h_retenues": 1.5 },
+{ "date": "2026-01-13", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 5.0 },
+{ "date": "2026-01-14", "debut_prevu": "08:45", "fin_prevue": "11:00", "debut_reel": "09:30", "fin_reelle": "11:45", "h_retenues": 2.5 },
+{ "date": "2026-01-15", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:56", "fin_reelle": "10:50", "h_retenues": 2.0 },
+{ "date": "2026-01-16", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:05", "h_retenues": 2.5 }
+]
+},
+"fevrier": {
+"periode_facturation": "SBE Février 2026",
+"h_facturer": {
+"prev-cocher":        91.5,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "09:00", "fin_reelle": "11:00", "h_retenues": 2.0 },
+{ "date": "2026-02-02", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-03", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-05", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "10:06", "h_retenues": 1.5 },
+{ "date": "2026-02-09", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:06", "h_retenues": 2.5 },
+{ "date": "2026-02-09", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:05", "h_retenues": 2.0 },
+{ "date": "2026-02-10", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-12", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 8.0 },
+{ "date": "2026-02-13", "debut_reel": "14:00", "fin_reelle": "15:06", "h_retenues": 1.5 },
+{ "date": "2026-02-14", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-16", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-16", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-17", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-18", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 8.0 },
+{ "date": "2026-02-19", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-21", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-23", "debut_reel": "08:55", "fin_reelle": "11:05", "h_retenues": 2.5 },
+{ "date": "2026-02-23", "debut_reel": "14:00", "fin_reelle": "16:06", "h_retenues": 2.5 },
+{ "date": "2026-02-24", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 },
+{ "date": "2026-02-25", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.0 },
+{ "date": "2026-02-26", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 },
+{ "date": "2026-02-28", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 }
+]
+}
+},
+{
+"_label": "REELLES=Oui / Pendulaire / ½h / Tol 5min",
+"params": {
+"psu_occasionnel_reelles": "Oui",
+"type_arrondi":            "Pendulaire",
+"pas_arrondi":             "½h",
+"tolerance_min":           5
+},
+"janvier": {
+"periode_facturation": "SBE Janvier 2026",
+"h_facturer": {
+"prev-cocher":        47.75,
+"pasforcer-cocher":   47.75,
+"pasforcer-decocher": 47.75,
+"forcer-decocher":    47.75
+},
+"jours": [
+{ "date": "2026-01-01", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-01-02", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-01-03", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 2.25 },
+{ "date": "2026-01-04", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:00", "h_retenues": 2.25 },
+{ "date": "2026-01-05", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-01-06", "debut_prevu": "09:00", "fin_prevue": "10:00", "debut_reel": "09:00", "fin_reelle": "10:06", "h_retenues": 1.5 },
+{ "date": "2026-01-07", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-01-08", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-01-09", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "13:50", "fin_reelle": "16:00", "h_retenues": 2.25 },
+{ "date": "2026-01-10", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:00", "h_retenues": 4.25 },
+{ "date": "2026-01-11", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 },
+{ "date": "2026-01-12", "debut_prevu": "14:00", "fin_prevue": "15:00", "debut_reel": "14:00", "fin_reelle": "15:06", "h_retenues": 1.5 },
+{ "date": "2026-01-13", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-01-14", "debut_prevu": "08:45", "fin_prevue": "11:00", "debut_reel": "09:30", "fin_reelle": "11:45", "h_retenues": 2.25 },
+{ "date": "2026-01-15", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:56", "fin_reelle": "10:50", "h_retenues": 2.25 },
+{ "date": "2026-01-16", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:05", "h_retenues": 2.0 }
+]
+},
+"fevrier": {
+"periode_facturation": "SBE Février 2026",
+"h_facturer": {
+"prev-cocher":        87.5,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "09:00", "fin_reelle": "11:00", "h_retenues": 2.0 },
+{ "date": "2026-02-02", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-03", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-05", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "10:06", "h_retenues": 1.5 },
+{ "date": "2026-02-09", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:06", "h_retenues": 2.5 },
+{ "date": "2026-02-09", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:05", "h_retenues": 2.0 },
+{ "date": "2026-02-10", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-12", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-13", "debut_reel": "14:00", "fin_reelle": "15:06", "h_retenues": 1.5 },
+{ "date": "2026-02-14", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-16", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 2.25 },
+{ "date": "2026-02-16", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-17", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-18", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-19", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-21", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-23", "debut_reel": "08:55", "fin_reelle": "11:05", "h_retenues": 2.0 },
+{ "date": "2026-02-23", "debut_reel": "14:00", "fin_reelle": "16:06", "h_retenues": 2.5 },
+{ "date": "2026-02-24", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 },
+{ "date": "2026-02-25", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-26", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 },
+{ "date": "2026-02-28", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 }
+]
+}
+},
+{
+"_label": "REELLES=Oui / Amplitude / ½h / Tol 5min",
+"params": {
+"psu_occasionnel_reelles": "Oui",
+"type_arrondi":            "Amplitude",
+"pas_arrondi":             "½h",
+"tolerance_min":           5
+},
+"janvier": {
+"periode_facturation": "SBE Janvier 2026",
+"h_facturer": {
+"prev-cocher":        49.0,
+"pasforcer-cocher":   49.0,
+"pasforcer-decocher": 49.0,
+"forcer-decocher":    49.0
+},
+"jours": [
+{ "date": "2026-01-01", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-01-02", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-01-03", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 2.5 },
+{ "date": "2026-01-04", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:00", "h_retenues": 2.5 },
+{ "date": "2026-01-05", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.0 },
+{ "date": "2026-01-06", "debut_prevu": "09:00", "fin_prevue": "10:00", "debut_reel": "09:00", "fin_reelle": "10:06", "h_retenues": 1.5 },
+{ "date": "2026-01-07", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-01-08", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-01-09", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "13:50", "fin_reelle": "16:00", "h_retenues": 2.5 },
+{ "date": "2026-01-10", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:00", "h_retenues": 4.5 },
+{ "date": "2026-01-11", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 },
+{ "date": "2026-01-12", "debut_prevu": "14:00", "fin_prevue": "15:00", "debut_reel": "14:00", "fin_reelle": "15:06", "h_retenues": 1.5 },
+{ "date": "2026-01-13", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-01-14", "debut_prevu": "08:45", "fin_prevue": "11:00", "debut_reel": "09:30", "fin_reelle": "11:45", "h_retenues": 2.5 },
+{ "date": "2026-01-15", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:56", "fin_reelle": "10:50", "h_retenues": 2.0 },
+{ "date": "2026-01-16", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:05", "h_retenues": 2.5 }
+]
+},
+"fevrier": {
+"periode_facturation": "SBE Février 2026",
+"h_facturer": {
+"prev-cocher":        86.0,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "09:00", "fin_reelle": "11:00", "h_retenues": 2.0 },
+{ "date": "2026-02-02", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-03", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-05", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "10:06", "h_retenues": 1.5 },
+{ "date": "2026-02-09", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:05", "h_retenues": 2.5 },
+{ "date": "2026-02-09", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:05", "h_retenues": 2.0 },
+{ "date": "2026-02-10", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-12", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-13", "debut_reel": "14:00", "fin_reelle": "15:06", "h_retenues": 1.5 },
+{ "date": "2026-02-14", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-16", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 2.5 },
+{ "date": "2026-02-16", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-17", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-18", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-19", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-21", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-23", "debut_reel": "08:55", "fin_reelle": "11:05", "h_retenues": 2.5 },
+{ "date": "2026-02-23", "debut_reel": "14:00", "fin_reelle": "16:06", "h_retenues": 2.5 },
+{ "date": "2026-02-24", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 },
+{ "date": "2026-02-25", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.0 },
+{ "date": "2026-02-26", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 },
+{ "date": "2026-02-28", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 }
+]
+}
+}
+]
+},
+"REGUL_HPA": {
+"_description": "Régulier crèche continue 07h00-19h00",
+"_formule": "H_contrat_prévu − H_absences_déductibles + H_dépassements",
+"type_contrat": "regulier",
+"cfg_familles_key": "F3",
+"cfg_ga_keys": ["regulPourcentHpa", "regulAgendaHpa"],
+"scenarios": [
+{
+"_label": "Pendulaire / ½h / Tol 5min",
+"params": {
+"type_arrondi": "Pendulaire",
+"pas_arrondi":  "½h",
+"tolerance_min": 5
+},
+"janvier": {
+"periode_facturation": "SBE Janvier 2026",
+"h_facturer": {
+"prev-cocher":        89.5,
+"pasforcer-cocher":   90.5,
+"pasforcer-decocher": 57.0,
+"forcer-decocher":    57.0
+},
+"_detail": {
+"prev-cocher":        "121 − 65 + 33.5 = 89.5",
+"pasforcer-cocher":   "122 − 65 + 33.5 = 90.5",
+"pasforcer-decocher": "122 − 65 = 57",
+"forcer-decocher":    "122 − 65 = 57"
+},
+"jours": [
+{ "date": "2026-01-01", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-02", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-03", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-01-05", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "09:00", "fin_reelle": "19:00", "h_retenues": 11.0 },
+{ "date": "2026-01-07", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-01-08", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:00", "h_retenues": 10.0 },
+{ "date": "2026-01-09", "debut_reel": "07:55", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-01-12", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:55", "fin_reelle": "18:05", "h_retenues": 10.0 },
+{ "date": "2026-01-14", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 }
+]
+},
+"fevrier_reelles_non": {
+"periode_facturation": "SBE Février 2026",
+"params_override": { "psu_occasionnel_reelles": "Non" },
+"h_facturer": {
+"prev-cocher":        194.5,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"_detail": {
+"prev-cocher": null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-03", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-02-05", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "19:00", "h_retenues": 10.0 },
+{ "date": "2026-02-07", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-09", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:55", "fin_reelle": "18:05", "h_retenues": 10.0 },
+{ "date": "2026-02-10", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:00", "h_retenues": 9.5 },
+{ "date": "2026-02-12", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-13", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-02-14", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-16", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-17", "debut_prevu": "09:00", "fin_prevue": "17:00", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-18", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-19", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-20", "debut_prevu": "09:00", "fin_prevue": "16:00", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-23", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:55", "fin_reelle": "18:05", "h_retenues": 10.0 },
+{ "date": "2026-02-24", "debut_prevu": "09:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-25", "debut_prevu": "08:00", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-02-26", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-27", "debut_prevu": "07:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 11.5 }
+]
+},
+"fevrier_reelles_oui": {
+"periode_facturation": "SBE Février 2026",
+"params_override": { "psu_occasionnel_reelles": "Oui" },
+"h_facturer": {
+"prev-cocher":        193.0,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"_detail": {
+"prev-cocher": null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-03", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-02-05", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "19:00", "h_retenues": 10.0 },
+{ "date": "2026-02-07", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-09", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:55", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-02-10", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:00", "h_retenues": 9.5 },
+{ "date": "2026-02-12", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-13", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-02-14", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-16", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-17", "debut_prevu": "09:00", "fin_prevue": "17:00", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-18", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-19", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-20", "debut_prevu": "09:00", "fin_prevue": "16:00", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-23", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:55", "fin_reelle": "18:05", "h_retenues": 10.0 },
+{ "date": "2026-02-24", "debut_prevu": "09:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-25", "debut_prevu": "08:00", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-26", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-27", "debut_prevu": "07:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 }
+]
+}
+},
+{
+"_label": "Amplitude / ½h / Tol 5min",
+"params": {
+"type_arrondi": "Amplitude",
+"pas_arrondi":  "½h",
+"tolerance_min": 5
+},
+"janvier": {
+"periode_facturation": "SBE Janvier 2026",
+"h_facturer": {
+"prev-cocher":        90.0,
+"pasforcer-cocher":   91.0,
+"pasforcer-decocher": 57.0,
+"forcer-decocher":    57.0
+},
+"_detail": {
+"prev-cocher":        "121 − 65 + 34.5 = 90.5",
+"pasforcer-cocher":   "122 − 65 + 34 = 91",
+"pasforcer-decocher": "122 − 65 = 57",
+"forcer-decocher":    "122 − 65 = 57"
+},
+"jours": [
+{ "date": "2026-01-01", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-02", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-01-03", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-01-05", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "09:00", "fin_reelle": "19:00", "h_retenues": 10.0 },
+{ "date": "2026-01-07", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-01-08", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:00", "h_retenues": 9.0 },
+{ "date": "2026-01-09", "debut_reel": "07:55", "fin_reelle": "18:05", "h_retenues": 10.5 },
+{ "date": "2026-01-12", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:55", "fin_reelle": "18:05", "h_retenues": 10.5 },
+{ "date": "2026-01-14", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 }
+]
+},
+"fevrier_reelles_non": {
+"periode_facturation": "SBE Février 2026",
+"params_override": { "psu_occasionnel_reelles": "Non" },
+"h_facturer": {
+"prev-cocher":        194.5,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"_detail": {
+"prev-cocher": null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-03", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-02-05", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "19:00", "h_retenues": 10.0 },
+{ "date": "2026-02-07", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-09", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:55", "fin_reelle": "18:05", "h_retenues": 10.5 },
+{ "date": "2026-02-10", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:00", "h_retenues": 9.5 },
+{ "date": "2026-02-12", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-13", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-02-14", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-16", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-17", "debut_prevu": "09:00", "fin_prevue": "17:00", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-18", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-19", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-20", "debut_prevu": "09:00", "fin_prevue": "16:00", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-23", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:55", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-02-24", "debut_prevu": "09:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-25", "debut_prevu": "08:00", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-02-26", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-27", "debut_prevu": "07:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 11.5 }
+]
+},
+"fevrier_reelles_oui": {
+"periode_facturation": "SBE Février 2026",
+"params_override": { "psu_occasionnel_reelles": "Oui" },
+"h_facturer": {
+"prev-cocher":        193.0,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"_detail": {
+"prev-cocher": null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-03", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.5 },
+{ "date": "2026-02-05", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "19:00", "h_retenues": 10.0 },
+{ "date": "2026-02-07", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-09", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:55", "fin_reelle": "18:05", "h_retenues": 10.0 },
+{ "date": "2026-02-10", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:00", "h_retenues": 9.5 },
+{ "date": "2026-02-12", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-13", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 },
+{ "date": "2026-02-14", "debut_reel": "08:00", "fin_reelle": "12:00", "h_retenues": 4.0 },
+{ "date": "2026-02-16", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-17", "debut_prevu": "09:00", "fin_prevue": "17:00", "debut_reel": "09:00", "fin_reelle": "17:00", "h_retenues": 8.0 },
+{ "date": "2026-02-18", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-19", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-20", "debut_prevu": "09:00", "fin_prevue": "16:00", "debut_reel": "09:00", "fin_reelle": "16:00", "h_retenues": 7.0 },
+{ "date": "2026-02-23", "debut_prevu": "08:00", "fin_prevue": "18:00", "debut_reel": "07:55", "fin_reelle": "18:06", "h_retenues": 10.0 },
+{ "date": "2026-02-24", "debut_prevu": "09:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:00", "h_retenues": 10.0 },
+{ "date": "2026-02-25", "debut_prevu": "08:00", "fin_prevue": "17:30", "debut_reel": "08:00", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-26", "debut_prevu": "08:30", "fin_prevue": "17:30", "debut_reel": "08:30", "fin_reelle": "17:30", "h_retenues": 9.0 },
+{ "date": "2026-02-27", "debut_prevu": "07:00", "fin_prevue": "18:00", "debut_reel": "08:00", "fin_reelle": "18:06", "h_retenues": 10.5 }
+]
+}
+}
+]
+},
+"REGUL_QUART": {
+"_description": "Régulier crèche coupée 08h15-11h45 / 13h45-18h45",
+"_formule": "H_contrat_prévu − H_absences_déductibles + H_dépassements",
+"type_contrat": "regulier",
+"cfg_familles_key": "F4",
+"cfg_ga_keys": ["regulPourcentQuarta", "regulAgendaQuarta"],
+"scenarios": [
+{
+"_label": "Pendulaire / ½h / Tol 5min",
+"params": {
+"type_arrondi": "Pendulaire",
+"pas_arrondi":  "½h",
+"tolerance_min": 5
+},
+"janvier": {
+"periode_facturation": "SBE Janvier 2026",
+"h_facturer": {
+"prev-cocher":        55.5,
+"pasforcer-cocher":   55.0,
+"pasforcer-decocher": 36.5,
+"forcer-decocher":    36.5
+},
+"_detail": {
+"prev-cocher":        "53 − 16 + 18.5 = 55.5",
+"pasforcer-cocher":   "52.5 − 16 + 18.5 = 55",
+"pasforcer-decocher": "52.5 − 16 = 36.5",
+"forcer-decocher":    "52.5 − 16 = 36.5"
+},
+"jours": [
+{ "date": "2026-01-01", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 8.0 },
+{ "date": "2026-01-05", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 2.25 },
+{ "date": "2026-01-05", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "13:50", "fin_reelle": "16:00", "h_retenues": 2.25 },
+{ "date": "2026-01-07", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-01-08", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-01-12", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "09:00", "fin_reelle": "11:06", "h_retenues": 2.5 },
+{ "date": "2026-01-12", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:06", "h_retenues": 2.5 },
+{ "date": "2026-01-13", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-01-14", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-01-15", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:00", "h_retenues": 5.0 },
+{ "date": "2026-01-16", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-01-21", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-01-23", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 },
+{ "date": "2026-01-29", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 }
+]
+},
+"fevrier_reelles_non": {
+"periode_facturation": "SBE Février 2026",
+"params_override": { "psu_occasionnel_reelles": "Non" },
+"h_facturer": {
+"prev-cocher":        93.25,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"_detail": {
+"prev-cocher": null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "09:00", "fin_reelle": "11:00", "h_retenues": 2.0 },
+{ "date": "2026-02-02", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-03", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-05", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "10:06", "h_retenues": 1.5 },
+{ "date": "2026-02-07", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-09", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:06", "h_retenues": 2.5 },
+{ "date": "2026-02-09", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:05", "h_retenues": 2.0 },
+{ "date": "2026-02-10", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-12", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 8.0 },
+{ "date": "2026-02-13", "debut_reel": "14:00", "fin_reelle": "15:06", "h_retenues": 1.5 },
+{ "date": "2026-02-14", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-16", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-16", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-17", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-18", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 8.0 },
+{ "date": "2026-02-19", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-21", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-23", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:05", "h_retenues": 2.0 },
+{ "date": "2026-02-23", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:06", "h_retenues": 2.5 },
+{ "date": "2026-02-24", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 },
+{ "date": "2026-02-25", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-26", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 },
+{ "date": "2026-02-28", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 }
+]
+},
+"fevrier_reelles_oui": {
+"periode_facturation": "SBE Février 2026",
+"params_override": { "psu_occasionnel_reelles": "Oui" },
+"h_facturer": {
+"prev-cocher":        87.5,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"_detail": {
+"prev-cocher": null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "09:00", "fin_reelle": "11:00", "h_retenues": 2.0 },
+{ "date": "2026-02-02", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-03", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-05", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "10:06", "h_retenues": 1.5 },
+{ "date": "2026-02-07", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-09", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:06", "h_retenues": 2.5 },
+{ "date": "2026-02-09", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:05", "h_retenues": 2.0 },
+{ "date": "2026-02-10", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-12", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 8.0 },
+{ "date": "2026-02-13", "debut_reel": "14:00", "fin_reelle": "15:06", "h_retenues": 1.5 },
+{ "date": "2026-02-14", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-16", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 2.25 },
+{ "date": "2026-02-16", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-17", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-18", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-19", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-21", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-23", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:05", "h_retenues": 2.0 },
+{ "date": "2026-02-23", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:06", "h_retenues": 2.5 },
+{ "date": "2026-02-24", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 },
+{ "date": "2026-02-25", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.25 },
+{ "date": "2026-02-26", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 },
+{ "date": "2026-02-28", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.25 }
+]
+}
+},
+{
+"_label": "Amplitude / ½h / Tol 5min",
+"params": {
+"type_arrondi": "Amplitude",
+"pas_arrondi":  "½h",
+"tolerance_min": 5
+},
+"janvier": {
+"periode_facturation": "SBE Janvier 2026",
+"h_facturer": {
+"prev-cocher":        55.0,
+"pasforcer-cocher":   54.5,
+"pasforcer-decocher": 36.5,
+"forcer-decocher":    36.5
+},
+"_detail": {
+"prev-cocher":        "53 − 16 + 18 = 55",
+"pasforcer-cocher":   "52.5 − 16 + 18 = 54.5",
+"pasforcer-decocher": "52.5 − 16 = 36.5",
+"forcer-decocher":    "52.5 − 16 = 36.5"
+},
+"jours": [
+{ "date": "2026-01-01", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 5.0 },
+{ "date": "2026-01-05", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 2.5 },
+{ "date": "2026-01-05", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "13:50", "fin_reelle": "16:00", "h_retenues": 2.5 },
+{ "date": "2026-01-07", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-01-08", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-01-12", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "09:00", "fin_reelle": "11:06", "h_retenues": 2.5 },
+{ "date": "2026-01-12", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:06", "h_retenues": 2.5 },
+{ "date": "2026-01-13", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.0 },
+{ "date": "2026-01-14", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-01-15", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:00", "h_retenues": 5.0 },
+{ "date": "2026-01-16", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-01-21", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.0 },
+{ "date": "2026-01-23", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 },
+{ "date": "2026-01-29", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 }
+]
+},
+"fevrier_reelles_non": {
+"periode_facturation": "SBE Février 2026",
+"params_override": { "psu_occasionnel_reelles": "Non" },
+"h_facturer": {
+"prev-cocher":        91.5,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"_detail": {
+"prev-cocher": null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "09:00", "fin_reelle": "11:00", "h_retenues": 2.0 },
+{ "date": "2026-02-02", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-03", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-05", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "10:06", "h_retenues": 1.5 },
+{ "date": "2026-02-07", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.0 },
+{ "date": "2026-02-09", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:06", "h_retenues": 2.5 },
+{ "date": "2026-02-09", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:05", "h_retenues": 2.0 },
+{ "date": "2026-02-10", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-12", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 8.0 },
+{ "date": "2026-02-13", "debut_reel": "14:00", "fin_reelle": "15:06", "h_retenues": 1.5 },
+{ "date": "2026-02-14", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.0 },
+{ "date": "2026-02-16", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-16", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-17", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-18", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 8.0 },
+{ "date": "2026-02-19", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-21", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.0 },
+{ "date": "2026-02-23", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:05", "h_retenues": 2.5 },
+{ "date": "2026-02-23", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:06", "h_retenues": 2.5 },
+{ "date": "2026-02-24", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 },
+{ "date": "2026-02-25", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.0 },
+{ "date": "2026-02-26", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 },
+{ "date": "2026-02-28", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 }
+]
+},
+"fevrier_reelles_oui": {
+"periode_facturation": "SBE Février 2026",
+"params_override": { "psu_occasionnel_reelles": "Oui" },
+"h_facturer": {
+"prev-cocher":        86.0,
+"pasforcer-cocher":   null,
+"pasforcer-decocher": null,
+"forcer-decocher":    null
+},
+"_detail": {
+"prev-cocher": null
+},
+"jours": [
+{ "date": "2026-02-02", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "09:00", "fin_reelle": "11:00", "h_retenues": 2.0 },
+{ "date": "2026-02-02", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-03", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-04", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-05", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-06", "debut_reel": "09:00", "fin_reelle": "10:06", "h_retenues": 1.5 },
+{ "date": "2026-02-07", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.0 },
+{ "date": "2026-02-09", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:06", "h_retenues": 2.5 },
+{ "date": "2026-02-09", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:05", "h_retenues": 2.0 },
+{ "date": "2026-02-10", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-11", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:00", "h_retenues": 3.0 },
+{ "date": "2026-02-12", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 8.0 },
+{ "date": "2026-02-13", "debut_reel": "14:00", "fin_reelle": "15:06", "h_retenues": 1.5 },
+{ "date": "2026-02-14", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.0 },
+{ "date": "2026-02-16", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:50", "fin_reelle": "11:00", "h_retenues": 2.5 },
+{ "date": "2026-02-16", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:00", "h_retenues": 2.0 },
+{ "date": "2026-02-17", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-18", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "08:45", "fin_reelle": "11:45", "h_retenues": 3.0 },
+{ "date": "2026-02-19", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:45", "h_retenues": 5.0 },
+{ "date": "2026-02-21", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.0 },
+{ "date": "2026-02-23", "debut_prevu": "09:00", "fin_prevue": "11:00", "debut_reel": "08:55", "fin_reelle": "11:05", "h_retenues": 2.5 },
+{ "date": "2026-02-23", "debut_prevu": "14:00", "fin_prevue": "16:00", "debut_reel": "14:00", "fin_reelle": "16:06", "h_retenues": 2.5 },
+{ "date": "2026-02-24", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 },
+{ "date": "2026-02-25", "debut_prevu": "08:45", "fin_prevue": "11:45", "debut_reel": "08:45", "fin_reelle": "11:46", "h_retenues": 3.0 },
+{ "date": "2026-02-26", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 },
+{ "date": "2026-02-28", "debut_prevu": "13:45", "fin_prevue": "18:45", "debut_reel": "13:45", "fin_reelle": "18:46", "h_retenues": 5.0 }
+]
+}
+}
+]
+}
+}
+}
